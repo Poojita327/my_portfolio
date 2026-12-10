@@ -38,7 +38,7 @@ const Navbar = () => {
         {/* Resume Button */}
         <div className="hidden md:block">
           <a
-            href="Pooja_Resume_.pdf"
+            href="Poojita_Kothagorla_Resume_.pdf"
             download
             className="px-5 py-2 rounded-xl bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-semibold shadow-lg hover:scale-105 transition-transform"
           >
